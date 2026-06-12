@@ -1,0 +1,7 @@
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/CMakeFiles/task4_logic.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/CMakeFiles/test_basic.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/CMakeFiles/test_circular.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/CMakeFiles/test_multiple.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/CMakeFiles/test.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/CMakeFiles/edit_cache.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/CMakeFiles/rebuild_cache.dir

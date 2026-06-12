@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/task1_tests.dir/src/logic.cpp.o CMakeFiles/task1_tests.dir/test/tests.cpp.o -o task1_tests

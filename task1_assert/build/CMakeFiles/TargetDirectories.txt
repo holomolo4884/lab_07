@@ -1,0 +1,3 @@
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task1_assert/build/CMakeFiles/task1_tests.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task1_assert/build/CMakeFiles/edit_cache.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task1_assert/build/CMakeFiles/rebuild_cache.dir

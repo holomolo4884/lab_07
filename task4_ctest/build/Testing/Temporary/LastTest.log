@@ -1,0 +1,48 @@
+Start testing: Jun 12 16:14 +07
+----------------------------------------------------------
+1/3 Testing: test_basic
+1/3 Test: test_basic
+Command: "/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/test_basic"
+Directory: /Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build
+"test_basic" start time: Jun 12 16:14 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.39 sec
+----------------------------------------------------------
+Test Passed.
+"test_basic" end time: Jun 12 16:14 +07
+"test_basic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: test_circular
+2/3 Test: test_circular
+Command: "/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/test_circular"
+Directory: /Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build
+"test_circular" start time: Jun 12 16:14 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.33 sec
+----------------------------------------------------------
+Test Passed.
+"test_circular" end time: Jun 12 16:14 +07
+"test_circular" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: test_multiple
+3/3 Test: test_multiple
+Command: "/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build/test_multiple"
+Directory: /Users/vladik/Documents/tpu_c++/2_semestr/lab_07/task4_ctest/build
+"test_multiple" start time: Jun 12 16:14 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.31 sec
+----------------------------------------------------------
+Test Passed.
+"test_multiple" end time: Jun 12 16:14 +07
+"test_multiple" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jun 12 16:14 +07

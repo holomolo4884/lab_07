@@ -1,0 +1,4 @@
+test_basic 1 0.38856
+test_circular 1 0.33191
+test_multiple 1 0.313606
+---

@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/tasks_gtest/build/cmake_install.cmake",
+		"/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/tasks_gtest/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/tasks_gtest/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/vladik/Documents/tpu_c++/2_semestr/lab_07/tasks_gtest/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

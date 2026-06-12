@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtask4_logic.a CMakeFiles/task4_logic.dir/src/logic.cpp.o
+/usr/bin/ranlib libtask4_logic.a
